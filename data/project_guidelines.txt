@@ -1,0 +1,6 @@
+Project Guidelines:
+All internship mini-assignments must be submitted as a single Jupyter Notebook.
+The code must follow clean coding style with proper comments.
+Deadlines are strict; late submissions incur a 10% penalty per day.
+Milestones include: Setup, Data Creation, Baseline RAG, Advanced RAG, and Final Tests.
+Documentation is mandatory.

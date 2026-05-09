@@ -1,0 +1,6 @@
+Company Leave Policy:
+Employees are entitled to 12 casual leaves and 10 sick leaves per year. 
+Casual leaves must be approved at least 3 days in advance.
+Sick leaves lasting more than 2 days require a medical certificate.
+A maximum of 5 casual leaves can be carried forward to the next year.
+Sick leaves cannot be carried forward.
